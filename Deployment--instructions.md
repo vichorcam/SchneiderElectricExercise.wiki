@@ -9,4 +9,4 @@
 
 4. In the Publish wizard window, **select the directory** where the application will be published (Use default for other settings).
 
-5. Browse to the directory selected in the previous step and **Double-click on setup.exe** file to install and use the application..
+5. Browse to the directory selected in the previous step and **Double-click on setup.exe** file to install and use the application.
